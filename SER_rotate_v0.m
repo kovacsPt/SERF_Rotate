@@ -1,3 +1,4 @@
+% Filename to be loaded
 filename = 'D:\Munkak\ZBL\Measurements\Wigner_ZBLLabor\Forgatas\SERF_rotate_v2.txt';
 
 opts = detectImportOptions(filename, 'Delimiter', '\t');
